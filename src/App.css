@@ -237,6 +237,30 @@
   transform: translateY(-1px);
 }
 
+.btn-resume {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--terminal-green-bright);
+  background: var(--terminal-green-dim);
+  border: 1px solid var(--border-accent);
+  padding: 11px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  box-shadow: 0 0 16px rgba(34, 197, 94, 0.18);
+  transition: all 0.2s ease;
+}
+
+.btn-resume:hover {
+  background: rgba(34, 197, 94, 0.22);
+  border-color: var(--terminal-green-bright);
+  box-shadow: 0 0 24px rgba(34, 197, 94, 0.35);
+  transform: translateY(-1px);
+}
+
 .btn-secondary {
   display: inline-flex;
   align-items: center;
@@ -1273,10 +1297,19 @@
 
 .project-footer {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
+  gap: 10px 16px;
   padding-top: 14px;
   border-top: 1px solid var(--border-subtle);
+}
+
+.project-links-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
 }
 
 .project-repo-ref {
@@ -1448,6 +1481,15 @@
 }
 
 .cp-hero-number {
+  font-family: var(--font-mono);
+  font-size: 14px; /* reduced from 20px for secondary emphasis */
+  font-weight: 500; /* lighter weight */
+  line-height: 1;
+  letter-spacing: -0.5px;
+  background: linear-gradient(135deg, var(--terminal-green-bright) 0%, #38bdf8 60%, var(--terminal-green) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
   font-family: var(--font-mono);
   font-size: 20px;
   font-weight: 700;

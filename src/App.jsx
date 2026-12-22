@@ -147,6 +147,13 @@ function App() {
               <a href="#terminal" className="btn-primary">
                 <span className="btn-icon">⚡</span> Run Terminal Commands
               </a>
+              <a
+                href={profile.contact.resumeUrl}
+                download="Edlyn_Jessica_Philip_Resume.pdf"
+                className="btn-resume"
+              >
+                <span className="btn-icon" aria-hidden="true">↓</span> Download Resume
+              </a>
               <a href="#projects" className="btn-secondary">
                 View Featured Work →
               </a>
@@ -157,18 +164,18 @@ function App() {
 
             <div className="hero-quick-specs">
               <div className="spec-item">
-                <span className="spec-val">9.19</span>
-                <span className="spec-label">B.E. CSE CGPA</span>
+                <span className="spec-val">9.19/10</span>
+                <span className="spec-label">CGPA</span>
               </div>
               <div className="spec-divider">/</div>
               <div className="spec-item">
-                <span className="spec-val">Java | Python</span>
-                <span className="spec-label">Core Languages</span>
+                <span className="spec-val">Java &amp; Python</span>
+                <span className="spec-label">Languages</span>
               </div>
               <div className="spec-divider">/</div>
               <div className="spec-item">
-                <span className="spec-val">FastAPI &amp; REST APIs</span>
-                <span className="spec-label">Backend Stack</span>
+                <span className="spec-val">Spring Boot &amp; FastAPI</span>
+                <span className="spec-label">Backend</span>
               </div>
               <div className="spec-divider">/</div>
               <div className="spec-item">
@@ -303,17 +310,7 @@ function App() {
 
                 <div className="project-footer">
                   <span className="project-repo-ref">Module: <code className="repo-code">{project.repoName}</code></span>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-                    {project.github && (
-                      <a
-                        href={project.github}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="project-action-link"
-                      >
-                        GitHub ↗
-                      </a>
-                    )}
+                  <div className="project-links-group">
                     {project.link && (
                       <a
                         href={project.link}
@@ -322,6 +319,27 @@ function App() {
                         className="project-action-link"
                       >
                         Live Demo ↗
+                      </a>
+                    )}
+                    {project.docs && (
+                      <a
+                        href={project.docs}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="project-action-link"
+                        aria-label={`${project.name} API Documentation`}
+                      >
+                        API Docs ↗
+                      </a>
+                    )}
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="project-action-link"
+                      >
+                        GitHub ↗
                       </a>
                     )}
                   </div>

@@ -152,10 +152,11 @@ export default function Terminal({ profile, onNavigateSection }) {
               </div>
               <div className="term-skill-cat">
                 <span className="term-cat-label">[Backend &amp; Data]</span>
-                <span className="term-pill">FastAPI</span>
                 <span className="term-pill">REST APIs</span>
                 <span className="term-pill">MySQL</span>
                 <span className="term-pill">SQLite</span>
+                <span className="term-pill">FastAPI</span>
+                <span className="term-pill">Spring Boot</span>
                 <span className="term-pill">PostgreSQL</span>
               </div>
               <div className="term-skill-cat">
@@ -205,15 +206,20 @@ export default function Terminal({ profile, onNavigateSection }) {
                       <span key={t} className="term-tag">{t}</span>
                     ))}
                   </div>
-                  <div style={{ marginTop: '6px', fontSize: '11px', display: 'flex', gap: '10px' }}>
-                    {proj.github && (
-                      <a href={proj.github} target="_blank" rel="noreferrer" className="term-link">
-                        GitHub ↗
-                      </a>
-                    )}
+                  <div style={{ marginTop: '6px', fontSize: '11px', display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
                     {proj.link && (
                       <a href={proj.link} target="_blank" rel="noreferrer" className="term-link">
                         Live Demo ↗
+                      </a>
+                    )}
+                    {proj.docs && (
+                      <a href={proj.docs} target="_blank" rel="noreferrer" className="term-link">
+                        API Docs ↗
+                      </a>
+                    )}
+                    {proj.github && (
+                      <a href={proj.github} target="_blank" rel="noreferrer" className="term-link">
+                        GitHub ↗
                       </a>
                     )}
                   </div>
@@ -313,7 +319,7 @@ Roles: Tech Intern @ Xebia | R&D Intern @ LoyalMed Devices
 ============================================================`}</pre>
                 <div className="term-tip">
                   {profile.contact.resumeAvailable ? (
-                    <a href="#contact" className="term-link">Download Full PDF Resume</a>
+                    <a href={profile.contact.resumeUrl} download="Edlyn_Jessica_Philip_Resume.pdf" className="term-link">Download Full PDF Resume</a>
                   ) : (
                     <span>Direct resume copy available upon request via <a href={`mailto:${profile.contact.email}`} className="term-link">{profile.contact.email}</a>.</span>
                   )}

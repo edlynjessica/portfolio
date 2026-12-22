@@ -14,7 +14,8 @@ export const profile = {
     email: "edlynjessica09@gmail.com",
     github: "https://github.com/edlynjessica",
     linkedin: "https://www.linkedin.com/in/edlyn-jessica-philip-086767337/",
-    resumeAvailable: false, // Set to true when resume PDF is uploaded
+    resumeUrl: "/resume.pdf", // Place your actual PDF at public/resume.pdf
+    resumeAvailable: true, // Set to true when resume PDF is uploaded
   },
 
   education: {
@@ -45,6 +46,7 @@ export const profile = {
       { name: "MySQL", level: "Intermediate", desc: "Relational schema design, constraints, indexing, and querying" },
       { name: "SQLite", level: "Familiar", desc: "Lightweight local relational storage for prototypes and embedded apps" },
       { name: "FastAPI", level: "Learning", desc: "Building asynchronous REST endpoints, request validation, and routing" },
+      { name: "Spring Boot", level: "Learning", desc: "Developing Java-based REST APIs, service layers, and backend fundamentals" },
       { name: "PostgreSQL", level: "Beginner", desc: "Relational database setup, queries, and structured data storage" },
     ],
     ai_ml: [
@@ -73,7 +75,7 @@ export const profile = {
   // Flat list for quick terminal lookups
   flatSkills: [
     "Java", "Python", "SQL",
-    "FastAPI", "REST APIs", "MySQL", "SQLite", "PostgreSQL",
+    "FastAPI", "Spring Boot", "REST APIs", "MySQL", "SQLite", "PostgreSQL",
     "Scikit-learn", "Pandas & NumPy", "LangChain", "RAG", "ChromaDB",
     "React", "Streamlit", "OutSystems", "Git & GitHub", "Postman",
     "Linux & Bash", "Docker", "Render", "Netlify", "Deployment",
@@ -85,15 +87,16 @@ export const profile = {
       id: "api-monitoring",
       name: "API Monitoring System",
       shortName: "API Monitor",
-      tagline: "Backend endpoint availability, latency tracking, and response correctness monitoring",
+      tagline: "Automated API health checks, response-time tracking, response validation, and PostgreSQL monitoring",
       description:
-        "Building a backend-focused API monitoring system to track endpoint availability, response times, and response correctness. The goal is to help identify failing endpoints, monitor performance, and validate API behavior through automated checks.",
-      tech: ["Python", "FastAPI", "REST APIs", "Postman"],
-      metrics: "Active development: automated health checks & response verification",
-      status: "In Development",
+        "Built and deployed a backend-focused API monitoring system using FastAPI and PostgreSQL. Supports automated API health checks, response-time tracking, response validation, JWT authentication, and persistent monitoring history via SQLAlchemy, with a Streamlit dashboard and Pytest coverage.",
+      tech: ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "JWT", "Streamlit", "Pytest"],
+      metrics: "Health checks, latency tracking, response validation, JWT auth & PostgreSQL persistence",
+      status: "Completed / Deployed",
       repoName: "API-Monitoring-Tool",
       github: "https://github.com/edlynjessica/API-Monitoring-Tool",
-      link: null,
+      docs: "https://api-monitoring-tool-hkcv.onrender.com/docs",
+      link: "https://api-monitoring-tool-edlynjessica.streamlit.app/",
     },
     {
       id: "hireready",
@@ -173,8 +176,8 @@ export const profile = {
     ratings: [
       {
         platform: "AtCoder",
-        value: "Rank 450",
-        note: "Brown rating",
+        value: "555",
+        note: "Maximum rating · Brown",
         url: "https://atcoder.jp/users/edlyn_jessica",
       },
       {
